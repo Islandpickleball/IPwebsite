@@ -8,7 +8,7 @@ Static multi-page site for Island Pickleball. No build step — open any page lo
 |---|---|
 | `index.html` | Home — coaching first: lessons, gift certificates, paddle picks |
 | `coaching.html` | Lessons on the private court — rates and booking |
-| `gifts.html` | Gift certificates (sold through Square eGift Cards) |
+| `gifts.html` | Gift certificates (sold through Gift Up) |
 | `paddles.html` | Paddle Picks — recommended paddles with affiliate links |
 | `partners.html` | Media kit page for brand partners |
 | `courts.html` | Court building, by referral (footer only) |
@@ -68,13 +68,13 @@ Served from `main` via GitHub Pages with custom domain `islandpickleball.org`
 (CNAME file in the repo root — do not delete). Merging a PR to `main` auto-deploys,
 usually within a couple of minutes.
 
-## Gift certificates (Square eGift Cards)
+## Gift certificates (Gift Up)
 
-1. In the Square Dashboard, go to **Gift Cards → eGift Cards** and turn on online sales.
-2. Copy your eGift Card order page link.
-3. Open `app.js` and paste it into `GIFT_CARD_LINK`. Every "Buy" button on `gifts.html` then opens Square.
+Gift certificates are sold through [Gift Up](https://giftup.com). The checkout is embedded in the `#buy` section of `gifts.html` (look for the `GIFT UP CHECKOUT` comment), and every "Buy" button scrolls to it. Items and prices are managed in the Gift Up dashboard, not in the HTML.
 
-Until it's set, the buttons scroll to a "buy by text" note with the phone number.
+Hosted checkout link (for texts, emails and social posts): https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3
+
+Payments only work once Stripe is connected in Gift Up → Settings → Payment methods.
 
 The holiday banner on `index.html` and `coaching.html` is the `<aside class="promo-banner">` near the top of each page. Delete it after Dec 31.
 

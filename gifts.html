@@ -64,8 +64,8 @@
         <p class="page-hero__lede">A pickleball lesson on a private island court, delivered by email in minutes. Perfect for the holidays, birthdays, and the doubles partner who needs a little help.</p>
         <p style="margin-top: var(--space-4); font-weight: 700;">Still shopping? Certificates arrive instantly, even on Christmas morning.</p>
         <div class="hero__actions" style="margin-top: var(--space-6);">
-          <!-- Buy buttons point to the Square eGift Card page once GIFT_CARD_LINK is set in app.js -->
-          <a class="btn btn--primary btn--lg" href="#buy-by-text" data-gift-link>Buy a Gift Certificate</a>
+          <!-- Buy buttons scroll to the Gift Up checkout embedded below -->
+          <a class="btn btn--primary btn--lg" href="#buy">Buy a Gift Certificate</a>
         </div>
       </div>
     </section>
@@ -85,7 +85,7 @@
               <h3 class="gift-card__title">Private Lesson</h3>
               <p class="gift-card__price">$90</p>
               <p class="gift-card__desc">One hour, one-on-one with Coach David. Or use it for a Three-and-Me session.</p>
-              <a class="btn btn--primary" href="#buy-by-text" data-gift-link>Buy this gift</a>
+              <a class="btn btn--primary" href="#buy">Buy this gift</a>
             </div>
           </article>
           <article class="gift-card">
@@ -94,7 +94,7 @@
               <h3 class="gift-card__title">Three-Lesson Pack</h3>
               <p class="gift-card__price">$250</p>
               <p class="gift-card__desc">Three one-hour private lessons. The fastest way to real improvement: build the skills, then turn them into match results.</p>
-              <a class="btn btn--primary" href="#buy-by-text" data-gift-link>Buy this gift</a>
+              <a class="btn btn--primary" href="#buy">Buy this gift</a>
             </div>
           </article>
           <article class="gift-card">
@@ -103,19 +103,33 @@
               <h3 class="gift-card__title">Group Clinic</h3>
               <p class="gift-card__price">$40</p>
               <p class="gift-card__desc">One spot in a Foursome Clinic (max four players). Great for friends, couples and doubles partners. Buy four to give a whole group.</p>
-              <a class="btn btn--primary" href="#buy-by-text" data-gift-link>Buy this gift</a>
+              <a class="btn btn--primary" href="#buy">Buy this gift</a>
             </div>
           </article>
           <article class="gift-card">
             <img src="./images/gifts/gift-any-amount.jpg" alt="Island Pickleball gift certificate for any amount" loading="lazy">
             <div class="gift-card__body">
               <h3 class="gift-card__title">Any Amount</h3>
-              <p class="gift-card__price">From $25</p>
+              <p class="gift-card__price">$25 to $1,000</p>
               <p class="gift-card__desc">Choose the value. Good toward any lesson, clinic or the Youth Academy.</p>
-              <a class="btn btn--primary" href="#buy-by-text" data-gift-link>Buy this gift</a>
+              <a class="btn btn--primary" href="#buy">Buy this gift</a>
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+
+    <!-- GIFT UP CHECKOUT: sold through Gift Up (giftup.com). Site ID below; manage items in the Gift Up dashboard. -->
+    <section class="section" id="buy">
+      <div class="container stack stack--lg">
+        <div>
+          <p class="kicker">Checkout</p>
+          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Buy a gift certificate</h2>
+          <p class="lede">Choose a certificate, add a note, and pay securely. Trouble loading? <a href="https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3" target="_blank" rel="noopener">Open the checkout in a new tab</a>.</p>
+        </div>
+        <div class="gift-up-target" data-site-id="821340a0-b3c3-4be4-b82e-b322c8f881d3" data-platform="Other"></div>
+        <script type="text/javascript"> (function (g, i, f, t, u, p, s) { g[u] = g[u] || function() { (g[u].q = g[u].q || []).push(arguments) }; p = i.createElement(f); p.async = 1; p.src = t; s = i.getElementsByTagName(f)[0]; s.parentNode.insertBefore(p, s); })(window, document, "script", "https://cdn.yourgift.cards/dist/gift-up.js", "giftup"); </script>
       </div>
     </section>
 
@@ -135,7 +149,7 @@
         <div class="stack">
           <p class="kicker">The fine print</p>
           <p>Certificates never expire. Lessons take place at Island Pickleball's private court in the San Juan Islands. Not redeemable for cash.</p>
-          <div id="buy-by-text" class="card" data-gift-fallback>
+          <div id="buy-by-text" class="card">
             <p class="card__title">Prefer to buy by phone?</p>
             <p>Call or text <a href="tel:+13606050634">(360) 605-0634</a> with the certificate you'd like and who it's for. David will send a secure payment link and email the certificate.</p>
           </div>
