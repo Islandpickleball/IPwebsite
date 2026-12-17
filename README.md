@@ -6,10 +6,13 @@ Static multi-page site for Island Pickleball. No build step — open any page lo
 
 | Page | Purpose |
 |---|---|
-| `index.html` | Home — five doors into the business |
-| `courts.html` | Court construction, resurfacing, striping |
+| `index.html` | Home — coaching first: lessons, gift certificates, paddle picks |
+| `coaching.html` | Lessons on the private court — rates and booking |
+| `gifts.html` | Gift certificates (sold through Square eGift Cards) |
+| `paddles.html` | Paddle Picks — recommended paddles with affiliate links |
+| `partners.html` | Media kit page for brand partners |
+| `courts.html` | Court building, by referral (footer only) |
 | `academy.html` | Youth Academy (ages 10+) — pricing, wristband ladder, registration |
-| `coaching.html` | Adult lessons & clinics — rates and booking |
 | `tournaments.html` | Island events calendar |
 | `escapes.html` | Hosted getaways — interest list |
 | `about.html` | David Kane, credentials, community |
@@ -64,3 +67,23 @@ both work fine alongside this setup.
 Served from `main` via GitHub Pages with custom domain `islandpickleball.org`
 (CNAME file in the repo root — do not delete). Merging a PR to `main` auto-deploys,
 usually within a couple of minutes.
+
+## Gift certificates (Square eGift Cards)
+
+1. In the Square Dashboard, go to **Gift Cards → eGift Cards** and turn on online sales.
+2. Copy your eGift Card order page link.
+3. Open `app.js` and paste it into `GIFT_CARD_LINK`. Every "Buy" button on `gifts.html` then opens Square.
+
+Until it's set, the buttons scroll to a "buy by text" note with the phone number.
+
+The holiday banner on `index.html` and `coaching.html` is the `<aside class="promo-banner">` near the top of each page. Delete it after Dec 31.
+
+## Placeholders still to fill
+
+Anything David still needs to supply is outlined with a dashed orange border (`class="placeholder"`) and marked with an HTML comment starting `PLACEHOLDER:`. Search for `PLACEHOLDER` to find them all:
+
+- `paddles.html` — paddle names, one-line takes, prices and affiliate links
+- `partners.html` — social follower counts and monthly website visitors
+
+Prices marked `PRICES: proposed` in `coaching.html` and `gifts.html` should be confirmed.
+

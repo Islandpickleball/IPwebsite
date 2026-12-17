@@ -31,6 +31,14 @@ var PAYMENT_LINKS = {
   pro: ''        // e.g. 'https://buy.stripe.com/yyyy' — $269 Academy Pro Tier
 };
 
+
+// Gift certificates are sold through Square eGift Cards.
+// In Square Dashboard > Gift Cards > eGift Cards, turn on online sales
+// and copy your eGift Card order page link, then paste it here, e.g.
+// 'https://squareup.com/gift/XXXXXXXX/order'.
+// Until it's set, every "Buy" button falls back to texting David.
+var GIFT_CARD_LINK = '';
+
 (function () {
   // ============ Mobile nav ============
   var burger = document.querySelector('.burger');
@@ -40,6 +48,18 @@ var PAYMENT_LINKS = {
       var open = burger.getAttribute('aria-expanded') === 'true';
       burger.setAttribute('aria-expanded', String(!open));
       mobileNav.setAttribute('data-open', String(!open));
+    });
+  }
+
+  // ============ Gift certificate buttons ============
+  if (GIFT_CARD_LINK) {
+    document.querySelectorAll('[data-gift-link]').forEach(function (a) {
+      a.setAttribute('href', GIFT_CARD_LINK);
+      a.setAttribute('target', '_blank');
+      a.setAttribute('rel', 'noopener');
+    });
+    document.querySelectorAll('[data-gift-fallback]').forEach(function (el) {
+      el.hidden = true;
     });
   }
 
