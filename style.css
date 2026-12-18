@@ -1631,3 +1631,8 @@ body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
   border-radius: 0 var(--radius-md) var(--radius-md) 0;
   font-style: italic;
 }
+
+/* Formspree spam trap. Must be display:none (not just visually hidden)
+   so phone autofill never fills it; a filled trap makes Formspree
+   silently drop the submission while still reporting success. */
+.honeypot { display: none !important; }
