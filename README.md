@@ -6,10 +6,13 @@ Static multi-page site for Island Pickleball. No build step — open any page lo
 
 | Page | Purpose |
 |---|---|
-| `index.html` | Home — five doors into the business |
-| `courts.html` | Court construction, resurfacing, striping |
+| `index.html` | Home — coaching first: lessons, gift certificates, paddle picks |
+| `coaching.html` | Lessons on the private court — rates and booking |
+| `gifts.html` | Gift certificates (sold through Gift Up) |
+| `paddles.html` | Paddle Picks — recommended paddles with affiliate links |
+| `partners.html` | Media kit page for brand partners |
+| `courts.html` | Court building, by referral (footer only) |
 | `academy.html` | Youth Academy (ages 10+) — pricing, wristband ladder, registration |
-| `coaching.html` | Adult lessons & clinics — rates and booking |
 | `tournaments.html` | Island events calendar |
 | `escapes.html` | Hosted getaways — interest list |
 | `about.html` | David Kane, credentials, community |
@@ -64,3 +67,23 @@ both work fine alongside this setup.
 Served from `main` via GitHub Pages with custom domain `islandpickleball.org`
 (CNAME file in the repo root — do not delete). Merging a PR to `main` auto-deploys,
 usually within a couple of minutes.
+
+## Gift certificates (Gift Up)
+
+Gift certificates are sold through [Gift Up](https://giftup.com). The checkout is embedded in the `#buy` section of `gifts.html` (look for the `GIFT UP CHECKOUT` comment), and every "Buy" button scrolls to it. Items and prices are managed in the Gift Up dashboard, not in the HTML.
+
+Hosted checkout link (for texts, emails and social posts): https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3
+
+Payments only work once Stripe is connected in Gift Up → Settings → Payment methods.
+
+The holiday banner on `index.html` and `coaching.html` is the `<aside class="promo-banner">` near the top of each page. Delete it after Dec 31.
+
+## Placeholders still to fill
+
+Anything David still needs to supply is outlined with a dashed orange border (`class="placeholder"`) and marked with an HTML comment starting `PLACEHOLDER:`. Search for `PLACEHOLDER` to find them all:
+
+- `paddles.html` — paddle names, one-line takes, prices and affiliate links
+- `partners.html` — social follower counts and monthly website visitors
+
+Prices marked `PRICES: proposed` in `coaching.html` and `gifts.html` should be confirmed.
+

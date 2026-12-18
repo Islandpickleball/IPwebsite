@@ -31,6 +31,8 @@ var PAYMENT_LINKS = {
   pro: ''        // e.g. 'https://buy.stripe.com/yyyy' — $269 Academy Pro Tier
 };
 
+
+
 (function () {
   // ============ Mobile nav ============
   var burger = document.querySelector('.burger');
