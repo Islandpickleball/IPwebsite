@@ -1517,3 +1517,20 @@ h1, h2, h3 {
 }
 .stat__num { font-family: var(--font-display); font-size: var(--text-xl); color: var(--color-primary); }
 .stat__label { font-size: var(--text-sm); color: var(--color-text-muted); }
+
+/* Form status messages always use dark text on their light background,
+   including inside dark (.section--deep) sections. */
+.form__success,
+.form__error,
+.form__unconfigured,
+.section--deep .form__success,
+.section--deep .form__error,
+.section--deep .form__unconfigured,
+.section--deep .form__success *,
+.section--deep .form__error *,
+.section--deep .form__unconfigured * {
+  color: var(--color-text);
+}
+.section--deep .form__pending {
+  color: var(--color-text-muted);
+}
