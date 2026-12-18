@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./base.css">
-  <link rel="stylesheet" href="./style.css?v=20261218b">
+  <link rel="stylesheet" href="./style.css?v=20261218m">
   <link rel="icon" href="./favicon.svg">
 </head>
 <body>
@@ -29,187 +29,97 @@
       </a>
       <nav class="nav" aria-label="Main">
         <ul class="nav__list" role="list">
-          <li><a class="nav__link" href="./coaching.html">Coaching</a></li>
+          <li><a class="nav__link" href="./coaching.html">Lessons</a></li>
           <li><a class="nav__link" href="./gifts.html" aria-current="page">Gift Certificates</a></li>
-          <li><a class="nav__link" href="./paddles.html">Paddle Picks</a></li>
-          <li><a class="nav__link" href="./academy.html">Academy</a></li>
-          <li><a class="nav__link" href="./partners.html">Partners</a></li>
-          <li><a class="nav__link" href="./about.html">About</a></li>
-          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a Lesson</a></li>
+          <li><a class="nav__link" href="./academy.html">Youth Academy</a></li>
+          <li><a class="nav__link" href="./about.html">About David</a></li>
+          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
         </ul>
       </nav>
-      <button class="burger" aria-expanded="false" aria-label="Open menu">
-        <span></span><span></span><span></span>
+      <button class="burger" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="burger__label">Menu</span>
+        <span class="burger__icon" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
     </div>
-    <div class="container mobile-nav" data-open="false">
+    <div class="container mobile-nav" id="mobile-nav" data-open="false">
       <ul class="mobile-nav__list" role="list">
-        <li><a class="mobile-nav__link" href="./coaching.html">Coaching</a></li>
+        <li><a class="mobile-nav__link" href="./coaching.html">Lessons</a></li>
         <li><a class="mobile-nav__link" href="./gifts.html" aria-current="page">Gift Certificates</a></li>
-        <li><a class="mobile-nav__link" href="./paddles.html">Paddle Picks</a></li>
-        <li><a class="mobile-nav__link" href="./academy.html">Academy</a></li>
-        <li><a class="mobile-nav__link" href="./partners.html">Partners</a></li>
-        <li><a class="mobile-nav__link" href="./about.html">About</a></li>
-        <li><a class="mobile-nav__link" href="./contact.html">Contact</a></li>
-        <li><a class="mobile-nav__link" href="./coaching.html#book"><strong>Book a Lesson</strong></a></li>
+        <li><a class="mobile-nav__link" href="./academy.html">Youth Academy</a></li>
+        <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
       </ul>
+      <p class="mobile-nav__more">More from the island</p>
+      <ul class="mobile-nav__chips" role="list">
+        <li><a class="mobile-nav__chip" href="./paddles.html">Recommended paddles</a></li>
+        <li><a class="mobile-nav__chip" href="./tournaments.html">Tournaments</a></li>
+        <li><a class="mobile-nav__chip" href="./escapes.html">Escapes</a></li>
+        <li><a class="mobile-nav__chip" href="./courts.html">Court building</a></li>
+        <li><a class="mobile-nav__chip" href="./partners.html">Partners</a></li>
+        <li><a class="mobile-nav__chip" href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="mobile-nav__phone"><a href="tel:+13606050634">Call or text (360) 605-0634</a></p>
     </div>
   </header>
 
   <main>
     <section class="page-hero">
       <div class="container">
-        <p class="kicker">Gift certificates</p>
+        <p class="kicker">Rates &amp; gift certificates</p>
         <h1 class="page-hero__title">Give the gift of a better game.</h1>
-        <p class="page-hero__lede">A pickleball lesson in the San Juan Islands, delivered by email in minutes. Perfect for the holidays, birthdays, and the doubles partner who needs a little help.</p>
-        <p style="margin-top: var(--space-4); font-weight: 700;">Still shopping? Certificates arrive instantly, even on Christmas morning.</p>
-        <div class="hero__actions" style="margin-top: var(--space-6);">
-          <!-- Buy buttons scroll to the Gift Up checkout embedded below -->
-          <a class="btn btn--primary btn--lg" href="#buy">Buy a Gift Certificate</a>
+        <p class="page-hero__lede">Every lesson and clinic is sold here, as a certificate emailed in minutes. Buy one for someone else, or for yourself and use the code when you book.</p>
+      </div>
+    </section>
+
+    <!-- The ONE place on the site with rates, descriptions and buy links.
+         Items, prices and descriptions are managed in the Gift Up dashboard (giftup.com). -->
+    <section class="section section--offset" id="buy">
+      <div class="container">
+        <div class="intro">
+          <p class="kicker">Buy online</p>
+          <h2>Five ways to give a lesson</h2>
+          <p class="lede">Pick a certificate, add a personal note, and we'll email it to you or straight to them.</p>
         </div>
+        <div class="gift-up-target" data-site-id="821340a0-b3c3-4be4-b82e-b322c8f881d3" data-platform="Other"></div>
+        <script type="text/javascript"> (function (g, i, f, t, u, p, s) { g[u] = g[u] || function() { (g[u].q = g[u].q || []).push(arguments) }; p = i.createElement(f); p.async = 1; p.src = t; s = i.getElementsByTagName(f)[0]; s.parentNode.insertBefore(p, s); })(window, document, "script", "https://cdn.yourgift.cards/dist/gift-up.js", "giftup"); </script>
+        <p class="price-note">Checkout not showing? <a href="https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
       </div>
     </section>
 
     <section class="section">
-      <div class="container stack stack--lg">
-        <div>
-          <p class="kicker">Choose a certificate</p>
-          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Five ways to give a lesson</h2>
-          <p class="lede">Pick a certificate, add a personal note, and we'll email it to you or straight to them.</p>
-        </div>
-        <!-- PRICES: proposed, David to confirm before merging -->
-        <div class="gift-grid">
-          <article class="gift-card">
-            <img src="./images/gifts/gift-private-lesson.jpg" alt="Island Pickleball gift certificate for a private lesson" loading="lazy">
-            <div class="gift-card__body">
-              <h3 class="gift-card__title">Private Lesson</h3>
-              <p class="gift-card__price">$80</p>
-              <p class="gift-card__desc">One hour of one-on-one coaching for adults 18+: strategy, shot selection, footwork and the mental game, built around the player's goals.</p>
-              <a class="btn btn--primary" href="#buy">Buy this gift</a>
-            </div>
-          </article>
-          <article class="gift-card">
-            <img src="./images/gifts/gift-lesson-pack.jpg" alt="Island Pickleball gift certificate for a three-lesson pack" loading="lazy">
-            <div class="gift-card__body">
-              <h3 class="gift-card__title">Three-Lesson Pack</h3>
-              <p class="gift-card__price">$225 <span style="font-weight:400;color:var(--color-text-muted)">($240 value)</span></p>
-              <p class="gift-card__desc">Three one-hour private lessons for adults 18+. The fastest way to real improvement: build skills, get reps, lock in for wins.</p>
-              <a class="btn btn--primary" href="#buy">Buy this gift</a>
-            </div>
-          </article>
-          <article class="gift-card">
-            <img src="./images/gifts/gift-group-clinic.jpg" alt="Island Pickleball gift certificate for a group clinic spot" loading="lazy">
-            <div class="gift-card__body">
-              <h3 class="gift-card__title">Group Clinic</h3>
-              <p class="gift-card__price">$35</p>
-              <p class="gift-card__desc">One spot in a group of four. Drills, gamified play and live coaching. Youth ages 10+ join youth-only clinics.</p>
-              <a class="btn btn--primary" href="#buy">Buy this gift</a>
-            </div>
-          </article>
-          <article class="gift-card">
-            <img src="./images/gifts/gift-clinic-pack.jpg" alt="Island Pickleball gift certificate for a group clinic 4-pack" loading="lazy">
-            <div class="gift-card__body">
-              <h3 class="gift-card__title">Clinic 4-Pack</h3>
-              <p class="gift-card__price">$120 <span style="font-weight:400;color:var(--color-text-muted)">($140 value)</span></p>
-              <p class="gift-card__desc">Four group clinic spots (groups of four). Save $20 and make it a habit.</p>
-              <a class="btn btn--primary" href="#buy">Buy this gift</a>
-            </div>
-          </article>
-          <article class="gift-card">
-            <img src="./images/gifts/gift-any-amount.jpg" alt="Island Pickleball gift certificate for any amount" loading="lazy">
-            <div class="gift-card__body">
-              <h3 class="gift-card__title">Any Amount</h3>
-              <p class="gift-card__price">$35 to $775</p>
-              <p class="gift-card__desc">Choose the value. Good toward any lesson or clinic.</p>
-              <a class="btn btn--primary" href="#buy">Buy this gift</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- GIFT UP CHECKOUT: sold through Gift Up (giftup.com). Site ID below; manage items in the Gift Up dashboard. -->
-    <section class="section" id="buy">
-      <div class="container stack stack--lg">
-        <div>
-          <p class="kicker">Checkout</p>
-          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Buy a gift certificate</h2>
-          <p class="lede">Choose a certificate, add a note, and pay securely. Trouble loading? <a href="https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3" target="_blank" rel="noopener">Open the checkout in a new tab</a>.</p>
-        </div>
-        <div class="gift-up-target" data-site-id="821340a0-b3c3-4be4-b82e-b322c8f881d3" data-platform="Other"></div>
-        <script type="text/javascript"> (function (g, i, f, t, u, p, s) { g[u] = g[u] || function() { (g[u].q = g[u].q || []).push(arguments) }; p = i.createElement(f); p.async = 1; p.src = t; s = i.getElementsByTagName(f)[0]; s.parentNode.insertBefore(p, s); })(window, document, "script", "https://cdn.yourgift.cards/dist/gift-up.js", "giftup"); </script>
-      </div>
-    </section>
-
-    <section class="section section--offset">
-      <div class="container split">
-        <div class="stack">
-          <p class="kicker">How it works</p>
-          <h2 style="font-size: var(--text-xl);">Three easy steps</h2>
-          <div class="card">
-            <ul>
-              <li><strong>1.</strong> Pick a certificate and add a personal note.</li>
-              <li><strong>2.</strong> We email it to you or straight to them.</li>
-              <li><strong>3.</strong> They text (360) 605-0634 or use the <a href="./coaching.html#book">booking form</a> to schedule.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="stack">
-          <p class="kicker">The fine print</p>
-          <p>Lessons take place in the San Juan Islands. Not redeemable for cash except as required by law.</p>
-          <div id="buy-by-text" class="card">
-            <p class="card__title">Prefer to buy by phone?</p>
-            <p>Call or text <a href="tel:+13606050634">(360) 605-0634</a> with the certificate you'd like and who it's for. David will send a secure payment link and email the certificate.</p>
-          </div>
-        </div>
+      <div class="container">
+        <p class="kicker">Good to know</p>
+        <ul class="tick-list" style="margin-top: var(--space-4);">
+          <li>Lessons and clinics are one hour.</li>
+          <li>Private lessons are for adults 18+. Youth 10+ join youth-only clinics and the <a href="./academy.html">Youth Academy</a>.</li>
+          <li>To redeem, text (360) 605-0634 or use the <a href="./coaching.html#book">booking form</a> with your certificate code.</li>
+          <li>Lessons take place in the San Juan Islands. Not redeemable for cash except as required by law.</li>
+        </ul>
       </div>
     </section>
   </main>
 
+
   <footer class="footer">
-    <div class="container">
-      <div class="footer__grid">
-        <div>
-          <p class="footer__brand-name">Island Pickleball</p>
-          <p class="footer__motto">Play hard. Be kind.</p>
-          <p style="font-size: var(--text-sm); margin-top: var(--space-4);">Private coaching in the San Juan Islands, Washington</p>
-        </div>
-        <div>
-          <h3>Train &amp; shop</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="./coaching.html">Coaching</a></li>
-            <li><a href="./gifts.html">Gift Certificates</a></li>
-            <li><a href="./paddles.html">Paddle Picks</a></li>
-            <li><a href="./academy.html">Youth Academy</a></li>
-            <li><a href="./partners.html">Partners</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>More from the island</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="./about.html">About David</a></li>
-            <li><a href="./tournaments.html">Tournaments</a></li>
-            <li><a href="./escapes.html">Escapes</a></li>
-            <li><a href="./courts.html">Court building (by referral)</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>Contact</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="tel:+13606050634">Call or text (360) 605-0634</a></li>
-            <li><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></li>
-            <li><a href="./contact.html">Contact page</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <span>© Island Pickleball. All rights reserved.</span>
-        <span>PPR Certified Coach · National Sports ID Verified · USA Pickleball member</span>
-      </div>
+    <div class="container footer__short">
+      <p class="footer__brand-name">Island Pickleball</p>
+      <p class="footer__motto">Play hard. Be kind.</p>
+      <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
+      <ul class="footer__inline" role="list">
+        <li><a href="./coaching.html">Lessons</a></li>
+        <li><a href="./gifts.html">Gift certificates</a></li>
+        <li><a href="./academy.html">Youth Academy</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member<br>© Island Pickleball, San Juan Islands, Washington</p>
     </div>
   </footer>
 
-  <script src="./app.js?v=20261218b"></script>
+  <nav class="action-bar" aria-label="Quick actions">
+    <a class="action-bar__btn" href="./coaching.html#book">Book a lesson</a>
+    <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Give a lesson</a>
+  </nav>
+
+  <script src="./app.js?v=20261218m"></script>
 </body>
 </html>

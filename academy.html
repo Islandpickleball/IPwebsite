@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./base.css">
-  <link rel="stylesheet" href="./style.css?v=20261218b">
+  <link rel="stylesheet" href="./style.css?v=20261218m">
   <link rel="icon" href="./favicon.svg">
 </head>
 <body>
@@ -29,30 +29,35 @@
       </a>
       <nav class="nav" aria-label="Main">
         <ul class="nav__list" role="list">
-          <li><a class="nav__link" href="./coaching.html">Coaching</a></li>
+          <li><a class="nav__link" href="./coaching.html">Lessons</a></li>
           <li><a class="nav__link" href="./gifts.html">Gift Certificates</a></li>
-          <li><a class="nav__link" href="./paddles.html">Paddle Picks</a></li>
-          <li><a class="nav__link" href="./academy.html" aria-current="page">Academy</a></li>
-          <li><a class="nav__link" href="./partners.html">Partners</a></li>
-          <li><a class="nav__link" href="./about.html">About</a></li>
-          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a Lesson</a></li>
+          <li><a class="nav__link" href="./academy.html" aria-current="page">Youth Academy</a></li>
+          <li><a class="nav__link" href="./about.html">About David</a></li>
+          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
         </ul>
       </nav>
-      <button class="burger" aria-expanded="false" aria-label="Open menu">
-        <span></span><span></span><span></span>
+      <button class="burger" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="burger__label">Menu</span>
+        <span class="burger__icon" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
     </div>
-    <div class="container mobile-nav" data-open="false">
+    <div class="container mobile-nav" id="mobile-nav" data-open="false">
       <ul class="mobile-nav__list" role="list">
-        <li><a class="mobile-nav__link" href="./coaching.html">Coaching</a></li>
+        <li><a class="mobile-nav__link" href="./coaching.html">Lessons</a></li>
         <li><a class="mobile-nav__link" href="./gifts.html">Gift Certificates</a></li>
-        <li><a class="mobile-nav__link" href="./paddles.html">Paddle Picks</a></li>
-        <li><a class="mobile-nav__link" href="./academy.html" aria-current="page">Academy</a></li>
-        <li><a class="mobile-nav__link" href="./partners.html">Partners</a></li>
-        <li><a class="mobile-nav__link" href="./about.html">About</a></li>
-        <li><a class="mobile-nav__link" href="./contact.html">Contact</a></li>
-        <li><a class="mobile-nav__link" href="./coaching.html#book"><strong>Book a Lesson</strong></a></li>
+        <li><a class="mobile-nav__link" href="./academy.html" aria-current="page">Youth Academy</a></li>
+        <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
       </ul>
+      <p class="mobile-nav__more">More from the island</p>
+      <ul class="mobile-nav__chips" role="list">
+        <li><a class="mobile-nav__chip" href="./paddles.html">Recommended paddles</a></li>
+        <li><a class="mobile-nav__chip" href="./tournaments.html">Tournaments</a></li>
+        <li><a class="mobile-nav__chip" href="./escapes.html">Escapes</a></li>
+        <li><a class="mobile-nav__chip" href="./courts.html">Court building</a></li>
+        <li><a class="mobile-nav__chip" href="./partners.html">Partners</a></li>
+        <li><a class="mobile-nav__chip" href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="mobile-nav__phone"><a href="tel:+13606050634">Call or text (360) 605-0634</a></p>
     </div>
   </header>
 
@@ -61,7 +66,8 @@
       <div class="container">
         <p class="kicker">Island Pickleball Academy</p>
         <h1 class="page-hero__title">Level up their game</h1>
-        <p class="page-hero__lede">San Juan Island's first dedicated youth pickleball program — structured instruction, athletic development, and high-energy fun for kids ages 10 and up.</p>
+        <p class="page-hero__lede">San Juan Island's first dedicated youth pickleball program — structured instruction, athletic development, and high-energy fun for kids ages 10 and up. Dates to be announced.</p>
+        <p class="teaser">Rumor has it a certain island favorite will be blowing the whistle alongside David. Ask your kids who they'd pick.</p>
       </div>
     </section>
 
@@ -83,7 +89,8 @@
               <p class="card__title">The details</p>
               <ul>
                 <li><strong>Ages:</strong> 10 and up, all skill levels welcome</li>
-                <li><strong>Format:</strong> 4-week cohort, one session per week</li>
+                <li><strong>Dates:</strong> to be announced</li>
+                <li><strong>Format:</strong> 4-week cohort, one 1.5-hour session per week</li>
                 <li><strong>Where:</strong> San Juan Island Fairgrounds indoor facility, Friday Harbor</li>
                 <li><strong>Class size:</strong> strictly capped at 16 players — two groups of eight for focused instruction</li>
                 <li><strong>Coach:</strong> David Kane, PPR Certified & annually background-checked</li>
@@ -175,7 +182,7 @@
           </div>
         </div>
         <p class="form__note">Pro Tier paddles are verified against the USA Pickleball approved equipment list. Returning families and waitlist members receive a 48-hour early-access window before public registration opens.</p>
-        <p class="form__note">Need a paddle for your player? See <a href="./paddles.html#kids">Kids' Paddle Picks</a>. Want to give the Academy as a gift? Use an <a href="./gifts.html">Any Amount gift certificate</a>.</p>
+        <p class="form__note">Need a paddle for your player? Ask David at the first session. Want to give the Academy as a gift? Use an <a href="./gifts.html#buy">Island Pickleball Gift Card for any amount</a>.</p>
       </div>
     </section>
 
@@ -186,31 +193,13 @@
           <p class="kicker">Our culture</p>
           <h2 style="font-size: var(--text-xl);">Play hard. Be kind.</h2>
         </div>
-        <div class="grid-3">
-          <div class="card">
-            <p class="card__title">Give your best</p>
-            <p>Move your feet, pay attention, try difficult things, and keep working after mistakes.</p>
-          </div>
-          <div class="card">
-            <p class="card__title">Stay composed</p>
-            <p>Feel your feelings — then breathe, reset, and choose your next action. Breathe. Reset. Next ball.</p>
-          </div>
-          <div class="card">
-            <p class="card__title">Speak with kindness</p>
-            <p>Encourage partners. Respect opponents. No mocking, taunting, or blame — ever.</p>
-          </div>
-          <div class="card">
-            <p class="card__title">Play with integrity</p>
-            <p>Be honest, take responsibility, and care more about a fair game than an easy point.</p>
-          </div>
-          <div class="card">
-            <p class="card__title">Lift the court</p>
-            <p>Include new players, recognize good play, and leave every court better than you found it.</p>
-          </div>
-          <div class="card">
-            <p class="card__title">Belong, first</p>
-            <p>Every player receives the Island Pickleball crew band at their first session — a symbol of belonging, not of skill. Skill bands are earned later, on the court.</p>
-          </div>
+        <div>
+          <details class="expand"><summary>Give your best</summary><p>Move your feet, pay attention, try difficult things, and keep working after mistakes.</p></details>
+          <details class="expand"><summary>Stay composed</summary><p>Feel your feelings — then breathe, reset, and choose your next action. Breathe. Reset. Next ball.</p></details>
+          <details class="expand"><summary>Speak with kindness</summary><p>Encourage partners. Respect opponents. No mocking, taunting, or blame — ever.</p></details>
+          <details class="expand"><summary>Play with integrity</summary><p>Be honest, take responsibility, and care more about a fair game than an easy point.</p></details>
+          <details class="expand"><summary>Lift the court</summary><p>Include new players, recognize good play, and leave every court better than you found it.</p></details>
+          <details class="expand"><summary>Belong, first</summary><p>Every player receives the Island Pickleball crew band at their first session — a symbol of belonging, not of skill. Skill bands are earned later, on the court.</p></details>
         </div>
       </div>
     </section>
@@ -245,7 +234,7 @@
         <div class="center" style="margin-bottom: var(--space-8);">
           <p class="kicker">Registration</p>
           <h2 style="font-size: var(--text-xl);">Save a spot in the crew</h2>
-          <p class="lede" style="margin-inline: auto;">Registration opens with a 48-hour early-access window for returning families and waitlist members, then opens to the public.</p>
+          <p class="lede" style="margin-inline: auto;">Dates are still being set. Registration opens with a 48-hour early-access window for returning families and waitlist members, then opens to the public.</p>
         </div>
         <form class="form" data-service="academy" style="margin-inline: auto;">
           <div class="form__pending" role="status">Sending…</div>
@@ -309,48 +298,26 @@
   </main>
 
   <footer class="footer">
-    <div class="container">
-      <div class="footer__grid">
-        <div>
-          <p class="footer__brand-name">Island Pickleball</p>
-          <p class="footer__motto">Play hard. Be kind.</p>
-          <p style="font-size: var(--text-sm); margin-top: var(--space-4);">Private coaching in the San Juan Islands, Washington</p>
-        </div>
-        <div>
-          <h3>Train &amp; shop</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="./coaching.html">Coaching</a></li>
-            <li><a href="./gifts.html">Gift Certificates</a></li>
-            <li><a href="./paddles.html">Paddle Picks</a></li>
-            <li><a href="./academy.html">Youth Academy</a></li>
-            <li><a href="./partners.html">Partners</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>More from the island</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="./about.html">About David</a></li>
-            <li><a href="./tournaments.html">Tournaments</a></li>
-            <li><a href="./escapes.html">Escapes</a></li>
-            <li><a href="./courts.html">Court building (by referral)</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>Contact</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="tel:+13606050634">Call or text (360) 605-0634</a></li>
-            <li><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></li>
-            <li><a href="./contact.html">Contact page</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <span>© Island Pickleball. All rights reserved.</span>
-        <span>PPR Certified Coach · National Sports ID Verified · USA Pickleball member</span>
-      </div>
+    <div class="container footer__short">
+      <p class="footer__brand-name">Island Pickleball</p>
+      <p class="footer__motto">Play hard. Be kind.</p>
+      <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
+      <ul class="footer__inline" role="list">
+        <li><a href="./coaching.html">Lessons</a></li>
+        <li><a href="./gifts.html">Gift certificates</a></li>
+        <li><a href="./academy.html">Youth Academy</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member<br>© Island Pickleball, San Juan Islands, Washington</p>
     </div>
   </footer>
 
-  <script src="./app.js?v=20261218b"></script>
+  <nav class="action-bar" aria-label="Quick actions">
+    <a class="action-bar__btn" href="./coaching.html#book">Book a lesson</a>
+    <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Give a lesson</a>
+  </nav>
+
+  <script src="./app.js?v=20261218m"></script>
 </body>
 </html>

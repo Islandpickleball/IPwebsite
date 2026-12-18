@@ -55,6 +55,8 @@ var PAYMENT_LINKS = {
       var open = burger.getAttribute('aria-expanded') === 'true';
       burger.setAttribute('aria-expanded', String(!open));
       mobileNav.setAttribute('data-open', String(!open));
+      var label = burger.querySelector('.burger__label');
+      if (label) label.textContent = open ? 'Menu' : 'Close';
     });
   }
 

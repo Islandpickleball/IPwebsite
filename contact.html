@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./base.css">
-  <link rel="stylesheet" href="./style.css?v=20261218b">
+  <link rel="stylesheet" href="./style.css?v=20261218m">
   <link rel="icon" href="./favicon.svg">
 </head>
 <body>
@@ -29,30 +29,35 @@
       </a>
       <nav class="nav" aria-label="Main">
         <ul class="nav__list" role="list">
-          <li><a class="nav__link" href="./coaching.html">Coaching</a></li>
+          <li><a class="nav__link" href="./coaching.html">Lessons</a></li>
           <li><a class="nav__link" href="./gifts.html">Gift Certificates</a></li>
-          <li><a class="nav__link" href="./paddles.html">Paddle Picks</a></li>
-          <li><a class="nav__link" href="./academy.html">Academy</a></li>
-          <li><a class="nav__link" href="./partners.html">Partners</a></li>
-          <li><a class="nav__link" href="./about.html">About</a></li>
-          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a Lesson</a></li>
+          <li><a class="nav__link" href="./academy.html">Youth Academy</a></li>
+          <li><a class="nav__link" href="./about.html">About David</a></li>
+          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
         </ul>
       </nav>
-      <button class="burger" aria-expanded="false" aria-label="Open menu">
-        <span></span><span></span><span></span>
+      <button class="burger" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="burger__label">Menu</span>
+        <span class="burger__icon" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
     </div>
-    <div class="container mobile-nav" data-open="false">
+    <div class="container mobile-nav" id="mobile-nav" data-open="false">
       <ul class="mobile-nav__list" role="list">
-        <li><a class="mobile-nav__link" href="./coaching.html">Coaching</a></li>
+        <li><a class="mobile-nav__link" href="./coaching.html">Lessons</a></li>
         <li><a class="mobile-nav__link" href="./gifts.html">Gift Certificates</a></li>
-        <li><a class="mobile-nav__link" href="./paddles.html">Paddle Picks</a></li>
-        <li><a class="mobile-nav__link" href="./academy.html">Academy</a></li>
-        <li><a class="mobile-nav__link" href="./partners.html">Partners</a></li>
-        <li><a class="mobile-nav__link" href="./about.html">About</a></li>
-        <li><a class="mobile-nav__link" href="./contact.html" aria-current="page">Contact</a></li>
-        <li><a class="mobile-nav__link" href="./coaching.html#book"><strong>Book a Lesson</strong></a></li>
+        <li><a class="mobile-nav__link" href="./academy.html">Youth Academy</a></li>
+        <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
       </ul>
+      <p class="mobile-nav__more">More from the island</p>
+      <ul class="mobile-nav__chips" role="list">
+        <li><a class="mobile-nav__chip" href="./paddles.html">Recommended paddles</a></li>
+        <li><a class="mobile-nav__chip" href="./tournaments.html">Tournaments</a></li>
+        <li><a class="mobile-nav__chip" href="./escapes.html">Escapes</a></li>
+        <li><a class="mobile-nav__chip" href="./courts.html">Court building</a></li>
+        <li><a class="mobile-nav__chip" href="./partners.html">Partners</a></li>
+        <li><a class="mobile-nav__chip" href="./contact.html" aria-current="page">Contact</a></li>
+      </ul>
+      <p class="mobile-nav__phone"><a href="tel:+13606050634">Call or text (360) 605-0634</a></p>
     </div>
   </header>
 
@@ -150,48 +155,26 @@
   </main>
 
   <footer class="footer">
-    <div class="container">
-      <div class="footer__grid">
-        <div>
-          <p class="footer__brand-name">Island Pickleball</p>
-          <p class="footer__motto">Play hard. Be kind.</p>
-          <p style="font-size: var(--text-sm); margin-top: var(--space-4);">Private coaching in the San Juan Islands, Washington</p>
-        </div>
-        <div>
-          <h3>Train &amp; shop</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="./coaching.html">Coaching</a></li>
-            <li><a href="./gifts.html">Gift Certificates</a></li>
-            <li><a href="./paddles.html">Paddle Picks</a></li>
-            <li><a href="./academy.html">Youth Academy</a></li>
-            <li><a href="./partners.html">Partners</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>More from the island</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="./about.html">About David</a></li>
-            <li><a href="./tournaments.html">Tournaments</a></li>
-            <li><a href="./escapes.html">Escapes</a></li>
-            <li><a href="./courts.html">Court building (by referral)</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>Contact</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="tel:+13606050634">Call or text (360) 605-0634</a></li>
-            <li><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></li>
-            <li><a href="./contact.html">Contact page</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <span>© Island Pickleball. All rights reserved.</span>
-        <span>PPR Certified Coach · National Sports ID Verified · USA Pickleball member</span>
-      </div>
+    <div class="container footer__short">
+      <p class="footer__brand-name">Island Pickleball</p>
+      <p class="footer__motto">Play hard. Be kind.</p>
+      <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
+      <ul class="footer__inline" role="list">
+        <li><a href="./coaching.html">Lessons</a></li>
+        <li><a href="./gifts.html">Gift certificates</a></li>
+        <li><a href="./academy.html">Youth Academy</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member<br>© Island Pickleball, San Juan Islands, Washington</p>
     </div>
   </footer>
 
-  <script src="./app.js?v=20261218b"></script>
+  <nav class="action-bar" aria-label="Quick actions">
+    <a class="action-bar__btn" href="./coaching.html#book">Book a lesson</a>
+    <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Give a lesson</a>
+  </nav>
+
+  <script src="./app.js?v=20261218m"></script>
 </body>
 </html>
