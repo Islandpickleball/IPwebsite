@@ -12,13 +12,26 @@
 // Leave a value as REPLACE_ME and that form will show a friendly
 // "not yet live" message instead of silently failing.
 // ------------------------------------------------------------
+// One Formspree form receives every form on the site; each email's
+// subject line says which form it came from. Paste the form's ID
+// (the part after /f/ in its endpoint URL) below.
+var FORMSPREE_ID = 'moewndnn';
+var FORMSPREE_URL = 'https://formspree.io/f/' + FORMSPREE_ID;
 var FORM_ENDPOINTS = {
-  contact:    'https://formspree.io/f/REPLACE_ME',
-  court:      'https://formspree.io/f/REPLACE_ME',
-  coaching:   'https://formspree.io/f/REPLACE_ME',
-  academy:    'https://formspree.io/f/REPLACE_ME',
-  tournament: 'https://formspree.io/f/REPLACE_ME',
-  escapes:    'https://formspree.io/f/REPLACE_ME'
+  contact:    FORMSPREE_URL,
+  court:      FORMSPREE_URL,
+  coaching:   FORMSPREE_URL,
+  academy:    FORMSPREE_URL,
+  tournament: FORMSPREE_URL,
+  escapes:    FORMSPREE_URL
+};
+var FORM_SUBJECTS = {
+  contact:    'Website: general message',
+  court:      'Website: court project inquiry',
+  coaching:   'Website: lesson request',
+  academy:    'Website: Academy registration',
+  tournament: 'Website: tournament notification signup',
+  escapes:    'Website: Escapes interest'
 };
 
 // Payment links for Academy registration (shown AFTER a successful
@@ -79,6 +92,7 @@ var PAYMENT_LINKS = {
       }
 
       var data = new FormData(form);
+      if (FORM_SUBJECTS[service] && !data.get('_subject')) data.append('_subject', FORM_SUBJECTS[service]);
       var submitBtn = form.querySelector('button[type="submit"]');
       var original = submitBtn ? submitBtn.textContent : '';
 

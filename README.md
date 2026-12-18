@@ -32,16 +32,12 @@ All forms submit to [Formspree](https://formspree.io) — a form backend for sta
 Submissions arrive in your inbox; no server needed. Until a form is connected, it shows a
 friendly "not connected yet" message with your phone number — nothing ever fails silently.
 
-### One-time setup (about 10 minutes)
+### One-time setup
 
-1. Create a free account at formspree.io (free plan: 50 submissions/month — enough to launch).
-2. Create six forms, one per service. Suggested names:
-   `Contact` · `Court Quote` · `Coaching Request` · `Academy Registration` · `Tournament Notify` · `Escapes Interest`
-3. Each form gets an endpoint like `https://formspree.io/f/xabcdwqk`.
-   Open `app.js` and paste each form's ID into `FORM_ENDPOINTS` — that file is the only edit.
-4. In each Formspree form's settings, confirm the notification email address (info@islandpickleball.org
-   or wherever you want submissions delivered).
-5. Commit and push — the forms are live. Submit a test on each one and check your inbox.
+1. Create a free Formspree account and one form (free plan: 50 submissions/month across the whole site).
+2. Copy the form's ID (the part after `/f/` in its endpoint, e.g. `xabcdwqk`) into `FORMSPREE_ID` in `app.js`.
+3. Every form on the site now posts to that one form. Each email's subject line says which page it came from (see `FORM_SUBJECTS` in `app.js`).
+4. Submit a test on the booking form and check your inbox.
 
 ### Academy payments (optional)
 
