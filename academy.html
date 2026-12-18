@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./base.css">
-  <link rel="stylesheet" href="./style.css?v=20261218m">
+  <link rel="stylesheet" href="./style.css?v=20261218n">
   <link rel="icon" href="./favicon.svg">
 </head>
 <body>
@@ -165,7 +165,7 @@
               <li>Official skill-ladder wristband progression</li>
               <li>Island Pickleball Cup finale & graduation</li>
             </ul>
-            <a class="btn btn--primary" href="#register-form">Register — Standard</a>
+            <a class="btn btn--primary" href="#register-form" data-pick-tier="standard">Register — Standard</a>
           </div>
           <div class="price-card price-card--featured">
             <span class="price-card__flag">Most popular</span>
@@ -178,7 +178,7 @@
               <li>Commemorative take-home wristband set</li>
               <li>Priority registration for future camps & tournaments</li>
             </ul>
-            <a class="btn btn--accent" href="#register-form">Register — Pro Tier</a>
+            <a class="btn btn--accent" href="#register-form" data-pick-tier="pro">Register — Pro Tier</a>
           </div>
         </div>
         <p class="form__note">Pro Tier paddles are verified against the USA Pickleball approved equipment list. Returning families and waitlist members receive a 48-hour early-access window before public registration opens.</p>
@@ -241,7 +241,7 @@
           <div class="form__success" role="status">Registration received. You're on the list, and we'll be in touch when dates are set.</div>
           <div class="form__error" role="alert">Something went wrong sending the registration — please try again, or call or text (360) 605-0634.</div>
           <div class="form__unconfigured" role="alert">Online registration isn't connected yet — we're finishing setup. Call or text (360) 605-0634 to register directly.</div>
-          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="honeypot" aria-hidden="true">
           <div class="form__row form__row--2">
             <div class="field">
               <label for="parent-name">Parent / guardian name</label>
@@ -318,6 +318,6 @@
     <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Give a lesson</a>
   </nav>
 
-  <script src="./app.js?v=20261218m"></script>
+  <script src="./app.js?v=20261218n"></script>
 </body>
 </html>
