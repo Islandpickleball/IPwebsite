@@ -60,6 +60,14 @@ var PAYMENT_LINKS = {
     });
   }
 
+  // ============ Academy: track buttons pick the matching track ============
+  document.querySelectorAll('[data-pick-tier]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      var select = document.getElementById('tier');
+      if (select) select.value = link.getAttribute('data-pick-tier');
+    });
+  });
+
   // ============ Form engine ============
   function showState(form, state) {
     var success = form.querySelector('.form__success');
